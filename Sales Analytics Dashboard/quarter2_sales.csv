@@ -1,0 +1,5 @@
+Region,Product,Sales,Discount(%),Revenue
+North,Widget A,1300,5,1235
+South,Widget B,850,10,765
+East,Widget C,1050,,997.5
+West,Widget D,980,8,901.6
